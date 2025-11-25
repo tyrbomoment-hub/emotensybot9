@@ -1,0 +1,138 @@
+{"timestamp": "2025-11-25T08:18:05.104057", "user_id": 5044626616, "event_type": "command_start", "content": "/start"}
+{"timestamp": "2025-11-25T08:18:15.847277", "user_id": 5044626616, "event_type": "callback", "content": "breath_menu"}
+{"timestamp": "2025-11-25T08:18:18.194415", "user_id": 5044626616, "event_type": "callback", "content": "breath_478"}
+{"timestamp": "2025-11-25T08:18:19.790719", "user_id": 5044626616, "event_type": "callback", "content": "breath_done"}
+{"timestamp": "2025-11-25T08:18:31.895783", "user_id": 5044626616, "event_type": "callback", "content": "breath_done"}
+{"timestamp": "2025-11-25T08:18:39.046405", "user_id": 5044626616, "event_type": "callback", "content": "back_to_menu"}
+{"timestamp": "2025-11-25T08:18:41.119148", "user_id": 5044626616, "event_type": "callback", "content": "psych_menu"}
+{"timestamp": "2025-11-25T08:18:43.507428", "user_id": 5044626616, "event_type": "callback", "content": "back_to_menu"}
+{"timestamp": "2025-11-25T08:18:44.742084", "user_id": 5044626616, "event_type": "callback", "content": "breath_menu"}
+{"timestamp": "2025-11-25T08:18:45.937593", "user_id": 5044626616, "event_type": "callback", "content": "back_to_menu"}
+{"timestamp": "2025-11-25T08:18:46.943208", "user_id": 5044626616, "event_type": "start_test", "content": "Тест стартовал"}
+{"timestamp": "2025-11-25T08:18:48.305445", "user_id": 5044626616, "event_type": "test_answer", "content": "q=0, raw=2, value=2, total_score=2"}
+{"timestamp": "2025-11-25T08:19:04.642639", "user_id": 5044626616, "event_type": "test_answer", "content": "q=1, raw=2, value=2, total_score=4"}
+{"timestamp": "2025-11-25T08:20:04.413189", "user_id": 5044626616, "event_type": "test_answer", "content": "q=2, raw=2, value=2, total_score=6"}
+{"timestamp": "2025-11-25T08:20:06.632725", "user_id": 5044626616, "event_type": "test_answer", "content": "q=3, raw=3, value=3, total_score=9"}
+{"timestamp": "2025-11-25T08:20:07.765564", "user_id": 5044626616, "event_type": "test_answer", "content": "q=4, raw=1, value=1, total_score=10"}
+{"timestamp": "2025-11-25T08:20:08.835349", "user_id": 5044626616, "event_type": "test_answer", "content": "q=5, raw=2, value=2, total_score=12"}
+{"timestamp": "2025-11-25T08:20:09.934747", "user_id": 5044626616, "event_type": "test_answer", "content": "q=6, raw=2, value=2, total_score=14"}
+{"timestamp": "2025-11-25T08:20:10.877183", "user_id": 5044626616, "event_type": "test_answer", "content": "q=7, raw=2, value=1, total_score=15"}
+{"timestamp": "2025-11-25T08:20:11.850432", "user_id": 5044626616, "event_type": "test_answer", "content": "q=8, raw=2, value=1, total_score=16"}
+{"timestamp": "2025-11-25T08:20:13.926385", "user_id": 5044626616, "event_type": "test_answer", "content": "q=9, raw=1, value=2, total_score=18"}
+{"timestamp": "2025-11-25T08:20:14.085712", "user_id": 5044626616, "event_type": "test_finished", "content": "score=18"}
+{"timestamp": "2025-11-25T08:20:15.731410", "user_id": 5044626616, "event_type": "callback", "content": "med_short"}
+{"timestamp": "2025-11-25T08:20:16.129483", "user_id": 5044626616, "event_type": "error", "content": "med_short send_audio error: Can't instantiate abstract class InputFile with abstract method read"}
+{"ts": "2025-11-25T08:38:32.800637Z", "user_id": 5044626616, "type": "command_start", "content": "/start", "extra": {}}
+{"ts": "2025-11-25T08:38:39.736713Z", "user_id": 5044626616, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T08:38:41.593738Z", "user_id": 5044626616, "type": "test_answer", "content": "q=0, raw=2, value=2, total_score=2", "extra": {}}
+{"ts": "2025-11-25T08:38:42.553889Z", "user_id": 5044626616, "type": "test_answer", "content": "q=1, raw=2, value=2, total_score=4", "extra": {}}
+{"ts": "2025-11-25T08:38:43.703363Z", "user_id": 5044626616, "type": "test_answer", "content": "q=2, raw=2, value=2, total_score=6", "extra": {}}
+{"ts": "2025-11-25T08:38:44.692848Z", "user_id": 5044626616, "type": "test_answer", "content": "q=3, raw=2, value=2, total_score=8", "extra": {}}
+{"ts": "2025-11-25T08:38:47.703347Z", "user_id": 5044626616, "type": "test_answer", "content": "q=4, raw=2, value=2, total_score=10", "extra": {}}
+{"ts": "2025-11-25T08:38:48.869374Z", "user_id": 5044626616, "type": "test_answer", "content": "q=5, raw=2, value=2, total_score=12", "extra": {}}
+{"ts": "2025-11-25T08:38:50.193804Z", "user_id": 5044626616, "type": "test_answer", "content": "q=6, raw=2, value=2, total_score=14", "extra": {}}
+{"ts": "2025-11-25T08:38:51.294804Z", "user_id": 5044626616, "type": "test_answer", "content": "q=7, raw=3, value=0, total_score=14", "extra": {}}
+{"ts": "2025-11-25T08:38:52.594014Z", "user_id": 5044626616, "type": "test_answer", "content": "q=8, raw=1, value=2, total_score=16", "extra": {}}
+{"ts": "2025-11-25T08:38:53.562144Z", "user_id": 5044626616, "type": "test_answer", "content": "q=9, raw=2, value=1, total_score=17", "extra": {}}
+{"ts": "2025-11-25T08:38:53.734838Z", "user_id": 5044626616, "type": "test_finished", "content": "score=17", "extra": {}}
+{"ts": "2025-11-25T08:46:43.016998Z", "user_id": 5044626616, "type": "command_start", "content": "/start", "extra": {}}
+{"ts": "2025-11-25T08:46:46.804674Z", "user_id": 5044626616, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T08:46:47.979657Z", "user_id": 5044626616, "type": "test_answer", "content": "q=0, raw=3, value=3, total_score=3", "extra": {}}
+{"ts": "2025-11-25T08:46:50.737422Z", "user_id": 5044626616, "type": "test_answer", "content": "q=1, raw=3, value=3, total_score=6", "extra": {}}
+{"ts": "2025-11-25T08:46:51.563383Z", "user_id": 5044626616, "type": "test_answer", "content": "q=2, raw=2, value=2, total_score=8", "extra": {}}
+{"ts": "2025-11-25T08:46:52.455952Z", "user_id": 5044626616, "type": "test_answer", "content": "q=3, raw=2, value=2, total_score=10", "extra": {}}
+{"ts": "2025-11-25T08:46:53.447332Z", "user_id": 5044626616, "type": "test_answer", "content": "q=4, raw=1, value=1, total_score=11", "extra": {}}
+{"ts": "2025-11-25T08:46:54.290857Z", "user_id": 5044626616, "type": "test_answer", "content": "q=5, raw=2, value=2, total_score=13", "extra": {}}
+{"ts": "2025-11-25T08:46:55.309998Z", "user_id": 5044626616, "type": "test_answer", "content": "q=6, raw=3, value=3, total_score=16", "extra": {}}
+{"ts": "2025-11-25T08:46:56.127344Z", "user_id": 5044626616, "type": "test_answer", "content": "q=7, raw=2, value=1, total_score=17", "extra": {}}
+{"ts": "2025-11-25T08:47:00.233382Z", "user_id": 5044626616, "type": "test_answer", "content": "q=8, raw=3, value=0, total_score=17", "extra": {}}
+{"ts": "2025-11-25T08:47:01.303402Z", "user_id": 5044626616, "type": "test_answer", "content": "q=9, raw=1, value=2, total_score=19", "extra": {}}
+{"ts": "2025-11-25T08:47:01.453835Z", "user_id": 5044626616, "type": "test_finished", "content": "score=19", "extra": {}}
+{"ts": "2025-11-25T08:47:02.986976Z", "user_id": 5044626616, "type": "callback", "content": "med_short", "extra": {}}
+{"ts": "2025-11-25T08:47:13.006196Z", "user_id": 5044626616, "type": "meditation_played", "content": "C:\\Users\\Admin\\Desktop\\Emotensia_bot\\media\\meditation.mp3", "extra": {}}
+{"ts": "2025-11-25T08:47:43.880082Z", "user_id": 5044626616, "type": "callback", "content": "med_done", "extra": {}}
+{"ts": "2025-11-25T08:47:46.876330Z", "user_id": 5044626616, "type": "callback", "content": "back_to_menu", "extra": {}}
+{"ts": "2025-11-25T08:48:12.164226Z", "user_id": 5044626616, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T08:48:13.887383Z", "user_id": 5044626616, "type": "test_answer", "content": "q=0, raw=2, value=2, total_score=2", "extra": {}}
+{"ts": "2025-11-25T08:48:14.778004Z", "user_id": 5044626616, "type": "test_answer", "content": "q=1, raw=2, value=2, total_score=4", "extra": {}}
+{"ts": "2025-11-25T08:48:15.533824Z", "user_id": 5044626616, "type": "test_answer", "content": "q=2, raw=2, value=2, total_score=6", "extra": {}}
+{"ts": "2025-11-25T08:48:16.268098Z", "user_id": 5044626616, "type": "test_answer", "content": "q=3, raw=2, value=2, total_score=8", "extra": {}}
+{"ts": "2025-11-25T08:48:17.760878Z", "user_id": 5044626616, "type": "test_answer", "content": "q=4, raw=2, value=2, total_score=10", "extra": {}}
+{"ts": "2025-11-25T08:48:18.679858Z", "user_id": 5044626616, "type": "test_answer", "content": "q=5, raw=2, value=2, total_score=12", "extra": {}}
+{"ts": "2025-11-25T08:48:19.511409Z", "user_id": 5044626616, "type": "test_answer", "content": "q=6, raw=2, value=2, total_score=14", "extra": {}}
+{"ts": "2025-11-25T08:48:20.272696Z", "user_id": 5044626616, "type": "test_answer", "content": "q=7, raw=2, value=1, total_score=15", "extra": {}}
+{"ts": "2025-11-25T08:48:21.239564Z", "user_id": 5044626616, "type": "test_answer", "content": "q=8, raw=2, value=1, total_score=16", "extra": {}}
+{"ts": "2025-11-25T08:48:25.252370Z", "user_id": 5044626616, "type": "test_answer", "content": "q=9, raw=1, value=2, total_score=18", "extra": {}}
+{"ts": "2025-11-25T08:48:25.405320Z", "user_id": 5044626616, "type": "test_finished", "content": "score=18", "extra": {}}
+{"ts": "2025-11-25T08:48:26.970374Z", "user_id": 5044626616, "type": "callback", "content": "music_focus", "extra": {}}
+{"ts": "2025-11-25T08:57:21.729390Z", "user_id": 5044626616, "type": "command_start", "content": "/start", "extra": {}}
+{"ts": "2025-11-25T08:57:23.358545Z", "user_id": 5044626616, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T08:57:24.627552Z", "user_id": 5044626616, "type": "test_answer", "content": "q=0, raw=2, value=2, total_score=2", "extra": {}}
+{"ts": "2025-11-25T08:57:25.703370Z", "user_id": 5044626616, "type": "test_answer", "content": "q=1, raw=2, value=2, total_score=4", "extra": {}}
+{"ts": "2025-11-25T08:57:26.580965Z", "user_id": 5044626616, "type": "test_answer", "content": "q=2, raw=2, value=2, total_score=6", "extra": {}}
+{"ts": "2025-11-25T08:57:27.426912Z", "user_id": 5044626616, "type": "test_answer", "content": "q=3, raw=2, value=2, total_score=8", "extra": {}}
+{"ts": "2025-11-25T08:57:31.427051Z", "user_id": 5044626616, "type": "test_answer", "content": "q=4, raw=2, value=2, total_score=10", "extra": {}}
+{"ts": "2025-11-25T08:57:32.592145Z", "user_id": 5044626616, "type": "test_answer", "content": "q=5, raw=2, value=2, total_score=12", "extra": {}}
+{"ts": "2025-11-25T08:57:35.178155Z", "user_id": 5044626616, "type": "test_answer", "content": "q=6, raw=2, value=2, total_score=14", "extra": {}}
+{"ts": "2025-11-25T08:57:37.122270Z", "user_id": 5044626616, "type": "test_answer", "content": "q=7, raw=2, value=1, total_score=15", "extra": {}}
+{"ts": "2025-11-25T08:57:38.382935Z", "user_id": 5044626616, "type": "test_answer", "content": "q=8, raw=2, value=1, total_score=16", "extra": {}}
+{"ts": "2025-11-25T08:57:39.293106Z", "user_id": 5044626616, "type": "test_answer", "content": "q=9, raw=2, value=1, total_score=17", "extra": {}}
+{"ts": "2025-11-25T08:57:39.485146Z", "user_id": 5044626616, "type": "test_finished", "content": "score=17", "extra": {}}
+{"ts": "2025-11-25T08:57:41.467067Z", "user_id": 5044626616, "type": "callback", "content": "music_focus", "extra": {}}
+{"ts": "2025-11-25T08:58:01.039142Z", "user_id": 5044626616, "type": "callback", "content": "back_to_menu", "extra": {}}
+{"ts": "2025-11-25T08:58:18.451279Z", "user_id": 1401004259, "type": "command_start", "content": "/start", "extra": {}}
+{"ts": "2025-11-25T08:58:23.139136Z", "user_id": 1401004259, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T08:58:24.837767Z", "user_id": 1401004259, "type": "test_answer", "content": "q=0, raw=3, value=3, total_score=3", "extra": {}}
+{"ts": "2025-11-25T08:58:25.710365Z", "user_id": 1401004259, "type": "test_answer", "content": "q=1, raw=3, value=3, total_score=6", "extra": {}}
+{"ts": "2025-11-25T08:58:26.625474Z", "user_id": 1401004259, "type": "test_answer", "content": "q=2, raw=3, value=3, total_score=9", "extra": {}}
+{"ts": "2025-11-25T08:58:27.520014Z", "user_id": 1401004259, "type": "test_answer", "content": "q=3, raw=3, value=3, total_score=12", "extra": {}}
+{"ts": "2025-11-25T08:58:28.561938Z", "user_id": 1401004259, "type": "test_answer", "content": "q=4, raw=3, value=3, total_score=15", "extra": {}}
+{"ts": "2025-11-25T08:58:29.487601Z", "user_id": 1401004259, "type": "test_answer", "content": "q=5, raw=3, value=3, total_score=18", "extra": {}}
+{"ts": "2025-11-25T08:58:31.923108Z", "user_id": 1401004259, "type": "test_answer", "content": "q=6, raw=3, value=3, total_score=21", "extra": {}}
+{"ts": "2025-11-25T08:58:32.690988Z", "user_id": 1401004259, "type": "test_answer", "content": "q=7, raw=3, value=0, total_score=21", "extra": {}}
+{"ts": "2025-11-25T08:58:33.402790Z", "user_id": 1401004259, "type": "test_answer", "content": "q=8, raw=3, value=0, total_score=21", "extra": {}}
+{"ts": "2025-11-25T08:58:34.312587Z", "user_id": 1401004259, "type": "test_answer", "content": "q=9, raw=3, value=0, total_score=21", "extra": {}}
+{"ts": "2025-11-25T08:58:35.391585Z", "user_id": 1401004259, "type": "test_finished", "content": "score=21", "extra": {}}
+{"ts": "2025-11-25T08:58:42.564774Z", "user_id": 1401004259, "type": "callback", "content": "med_short", "extra": {}}
+{"ts": "2025-11-25T08:58:44.670888Z", "user_id": 1401004259, "type": "meditation_played", "content": "C:\\Users\\Admin\\Desktop\\Emotensia_bot\\media\\meditation.mp3", "extra": {}}
+{"ts": "2025-11-25T08:58:46.142245Z", "user_id": 1401004259, "type": "callback", "content": "back_to_menu", "extra": {}}
+{"ts": "2025-11-25T08:58:47.432570Z", "user_id": 1401004259, "type": "callback", "content": "art_menu", "extra": {}}
+{"ts": "2025-11-25T08:58:49.019615Z", "user_id": 1401004259, "type": "callback", "content": "med_short", "extra": {}}
+{"ts": "2025-11-25T08:58:50.787008Z", "user_id": 1401004259, "type": "meditation_played", "content": "C:\\Users\\Admin\\Desktop\\Emotensia_bot\\media\\meditation.mp3", "extra": {}}
+{"ts": "2025-11-25T08:58:52.170220Z", "user_id": 1401004259, "type": "callback", "content": "back_to_menu", "extra": {}}
+{"ts": "2025-11-25T08:58:53.657891Z", "user_id": 1401004259, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T08:58:55.621991Z", "user_id": 1401004259, "type": "test_answer", "content": "q=0, raw=2, value=2, total_score=2", "extra": {}}
+{"ts": "2025-11-25T08:58:56.408184Z", "user_id": 1401004259, "type": "test_answer", "content": "q=1, raw=2, value=2, total_score=4", "extra": {}}
+{"ts": "2025-11-25T08:58:58.777711Z", "user_id": 1401004259, "type": "test_answer", "content": "q=2, raw=2, value=2, total_score=6", "extra": {}}
+{"ts": "2025-11-25T08:58:59.677923Z", "user_id": 1401004259, "type": "test_answer", "content": "q=3, raw=2, value=2, total_score=8", "extra": {}}
+{"ts": "2025-11-25T08:59:00.536184Z", "user_id": 1401004259, "type": "test_answer", "content": "q=4, raw=2, value=2, total_score=10", "extra": {}}
+{"ts": "2025-11-25T08:59:01.328387Z", "user_id": 1401004259, "type": "test_answer", "content": "q=5, raw=2, value=2, total_score=12", "extra": {}}
+{"ts": "2025-11-25T08:59:02.234340Z", "user_id": 1401004259, "type": "test_answer", "content": "q=6, raw=2, value=2, total_score=14", "extra": {}}
+{"ts": "2025-11-25T08:59:02.993934Z", "user_id": 1401004259, "type": "test_answer", "content": "q=7, raw=2, value=1, total_score=15", "extra": {}}
+{"ts": "2025-11-25T08:59:03.852431Z", "user_id": 1401004259, "type": "test_answer", "content": "q=8, raw=2, value=1, total_score=16", "extra": {}}
+{"ts": "2025-11-25T08:59:04.700203Z", "user_id": 1401004259, "type": "test_answer", "content": "q=9, raw=2, value=1, total_score=17", "extra": {}}
+{"ts": "2025-11-25T08:59:04.873511Z", "user_id": 1401004259, "type": "test_finished", "content": "score=17", "extra": {}}
+{"ts": "2025-11-25T08:59:08.465098Z", "user_id": 1401004259, "type": "callback", "content": "music_focus", "extra": {}}
+{"ts": "2025-11-25T09:05:39.648594Z", "user_id": 1013960962, "type": "message", "content": "Старт", "extra": {}}
+{"ts": "2025-11-25T09:05:42.008903Z", "user_id": 1401004259, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T09:05:43.365344Z", "user_id": 1401004259, "type": "test_answer", "content": "q=0, raw=3, value=3, total_score=3", "extra": {}}
+{"ts": "2025-11-25T09:05:44.144212Z", "user_id": 1401004259, "type": "test_answer", "content": "q=1, raw=3, value=3, total_score=6", "extra": {}}
+{"ts": "2025-11-25T09:05:44.915671Z", "user_id": 1401004259, "type": "test_answer", "content": "q=2, raw=3, value=3, total_score=9", "extra": {}}
+{"ts": "2025-11-25T09:05:45.481946Z", "user_id": 1401004259, "type": "test_answer", "content": "q=3, raw=3, value=3, total_score=12", "extra": {}}
+{"ts": "2025-11-25T09:05:47.844896Z", "user_id": 1401004259, "type": "test_answer", "content": "q=4, raw=3, value=3, total_score=15", "extra": {}}
+{"ts": "2025-11-25T09:05:48.738382Z", "user_id": 1013960962, "type": "callback", "content": "breath_menu", "extra": {}}
+{"ts": "2025-11-25T09:05:48.869880Z", "user_id": 1401004259, "type": "test_answer", "content": "q=5, raw=3, value=3, total_score=18", "extra": {}}
+{"ts": "2025-11-25T09:05:49.637502Z", "user_id": 1401004259, "type": "test_answer", "content": "q=6, raw=3, value=3, total_score=21", "extra": {}}
+{"ts": "2025-11-25T09:05:50.343417Z", "user_id": 1401004259, "type": "test_answer", "content": "q=7, raw=3, value=0, total_score=21", "extra": {}}
+{"ts": "2025-11-25T09:05:51.094830Z", "user_id": 1401004259, "type": "test_answer", "content": "q=8, raw=3, value=0, total_score=21", "extra": {}}
+{"ts": "2025-11-25T09:05:55.078959Z", "user_id": 1401004259, "type": "test_answer", "content": "q=9, raw=3, value=0, total_score=21", "extra": {}}
+{"ts": "2025-11-25T09:05:55.244527Z", "user_id": 1401004259, "type": "test_finished", "content": "score=21", "extra": {}}
+{"ts": "2025-11-25T09:05:55.475460Z", "user_id": 1013960962, "type": "callback", "content": "breath_deep", "extra": {}}
+{"ts": "2025-11-25T09:05:59.196007Z", "user_id": 1013960962, "type": "callback", "content": "back_to_menu", "extra": {}}
+{"ts": "2025-11-25T09:06:04.491069Z", "user_id": 1013960962, "type": "start_test", "content": "Тест стартовал", "extra": {}}
+{"ts": "2025-11-25T09:06:25.249640Z", "user_id": 1013960962, "type": "test_answer", "content": "q=0, raw=0, value=0, total_score=0", "extra": {}}
+{"ts": "2025-11-25T09:06:35.978416Z", "user_id": 1013960962, "type": "test_answer", "content": "q=1, raw=3, value=3, total_score=3", "extra": {}}
+{"ts": "2025-11-25T09:06:41.474584Z", "user_id": 1013960962, "type": "test_answer", "content": "q=2, raw=3, value=3, total_score=6", "extra": {}}
+{"ts": "2025-11-25T09:06:51.449204Z", "user_id": 1013960962, "type": "test_answer", "content": "q=3, raw=1, value=1, total_score=7", "extra": {}}
+{"ts": "2025-11-25T09:07:02.501749Z", "user_id": 1013960962, "type": "test_answer", "content": "q=4, raw=1, value=1, total_score=8", "extra": {}}
+{"ts": "2025-11-25T09:07:13.537202Z", "user_id": 1013960962, "type": "test_answer", "content": "q=5, raw=0, value=0, total_score=8", "extra": {}}
